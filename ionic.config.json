@@ -1,0 +1,7 @@
+{
+  "name": "garage-finder",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
